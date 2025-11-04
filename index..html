@@ -1,32 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Magnetic Card</title>
-<style>
-body {
-  background: #111;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  perspective: 1000px;
-}
-.card {
-  width: 250px;
-  height: 350px;
-  background: linear-gradient(145deg, #0ff, #09f);
-  border-radius: 20px;
-  box-shadow: 0 10px 30px #09f5;
-  transition: transform 0.3s;
-}
-.card:hover {
-  transform: rotateY(15deg) rotateX(10deg) scale(1.05);
-}
-</style>
-</head>
-<body>
-  <div class="card"></div>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magnetic Card</title>
+    <style>
+      body {
+        width: 100%;
+        height: 100vh;
+        background: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        perspective: 1000px;
+      }
+      .card {
+        width: 250px;
+        height: 350px;
+        border-radius: 20px;
+        transition: transform 0.3s;
+        cursor: pointer;
+      }
+      img {
+        width: 100%;
+        height: 100%;
+        border-radius: 20px;
+        box-shadow: 0 0 20px #ff730055;
+      }
+      .card:hover {
+        transform: rotateY(15deg) rotateX(10deg) scale(1.08);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img src="/card.jpg" alt="Card" />
+    </div>
+  </body>
 </html>
